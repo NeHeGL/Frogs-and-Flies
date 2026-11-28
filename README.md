@@ -52,14 +52,11 @@ python main.py
 > pip install --only-binary :all: pygame-ce
 > ```
 
-## Building the Exe (Windows)
+## Building from source
 
-```bash
-pip install pyinstaller
-python -m PyInstaller --onefile --windowed --name "Frogs and Flies" --icon "frog_icon.ico" --add-data "sounds;sounds" --add-data "frog_icon.ico;." main.py
-```
+Run **`build.bat`** (double-click it, or run it from a command prompt in this folder). It needs Python 3.11 or newer on the PATH; it sets up a local `.venv`, installs the requirements and PyInstaller, and builds `dist\Frogs and Flies.exe`.
 
-The exe will be in `dist/Frogs and Flies.exe`.
+Releases are made the same way: the GitHub **Release** workflow (`.github/workflows/release.yml`, run from the Actions tab with a version such as `v1.2.3`) runs `build.bat`, then publishes `Frogs-and-Flies-vX.Y.Z-windows-x64.zip` holding the program, `README.md` and `app_image.jpg`.
 
 ## Configuration
 
