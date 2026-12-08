@@ -2,7 +2,7 @@
 
 **2026 Jeff Molofee (NeHe)**
 
-A faithful Python/pygame reimplementation of the classic **Frogs and Flies** (Activision, 1982) for the Atari 2600, reverse-engineered from the original 6502 assembly source.
+A faithful Python/pygame reimplementation of the classic **Frogs and Flies** (Mattel Electronics, M Network label, 1982) for the Atari 2600, reverse-engineered from the original 6502 assembly source.
 
 <p align="center">
   <img src="app_image.jpg" alt="Frogs and Flies screenshot" width="100%">
@@ -93,7 +93,7 @@ Settings are saved automatically to `frogs and flies.cfg` (JSON) next to the exe
 
 ## Credits
 
-Original game: **Frogs and Flies** by Activision (1982)  
+Original game: **Frogs and Flies** by Mattel Electronics, released under its M Network label (1982)  
 Python reimplementation by [NeHe Productions](https://nehe.gamedev.net)
 
 ## Support
