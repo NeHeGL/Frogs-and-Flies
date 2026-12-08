@@ -95,3 +95,9 @@ Settings are saved automatically to `frogs and flies.cfg` (JSON) next to the exe
 
 Original game: **Frogs and Flies** by Activision (1982)  
 Python reimplementation by [NeHe Productions](https://nehe.gamedev.net)
+
+## Support
+
+If you find this project useful, you can support my work on [Ko-fi](https://ko-fi.com/nehegl).
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/nehegl)
