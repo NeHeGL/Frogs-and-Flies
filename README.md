@@ -3,7 +3,7 @@
 **Runs on Windows, Linux and macOS.** The release download is for Windows; on Linux and macOS, run `sh setup.sh` from the source. macOS is untested.
 
 > An unofficial fan remake, free and not affiliated with or endorsed by Atari. *Frogs and Flies* (Mattel Electronics,
-> M Network, 1982), its name and its graphics belong to their owner, Atari.
+> M Network, 1982), its name and its graphics belong to their owner, Atari. If you hold those rights and object, please open an issue and I will remove it.
 
 ## Setup (from the source code)
 
