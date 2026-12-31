@@ -10,6 +10,14 @@ A faithful Python/pygame reimplementation of the classic **Frogs and Flies** (Ma
 
 *Two frogs sit on lily pads, catching fireflies as the sky darkens over the course of the game.*
 
+## What's New
+
+### v2.0.0
+
+- **Fixed:** the game now starts, without sound, when there is no audio device (before, it failed).
+- **Added:** build scripts for Linux (`build_linux.sh`) and macOS (`build_mac.sh`). Windows is tested most; macOS is untested. The download is for Windows.
+- The Windows build script is now `build_windows.bat` (was `build.bat`).
+
 ## Features
 
 - Exact physics and game logic ported from 6502 assembly
