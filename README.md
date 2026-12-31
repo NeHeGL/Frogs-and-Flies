@@ -1,13 +1,13 @@
 # Frogs and Flies
 
-**Runs on Windows, Linux and macOS.** The release download is for Windows; on Linux and macOS, run `sh setup.sh` from the source. macOS is untested.
+**Runs on Windows, Mac and Linux.** Ready-made downloads for each are on the [Releases page](https://github.com/NeHeGL/Frogs-and-Flies/releases/latest). The Mac version hasn't been tried on a real Mac: if you have one, please test it and open an issue.
 
 > An unofficial fan remake, free and not affiliated with or endorsed by Atari. *Frogs and Flies* (Mattel Electronics,
 > M Network, 1982), its name and its graphics belong to their owner, Atari. If you hold those rights and object, please open an issue and I will remove it.
 
 ## Setup (from the source code)
 
-To build the Linux and Mac version, download the source code first: **Code**, then **Download ZIP** (or `git clone`). The release download is only the Windows program.
+You only need this if you'd rather build it yourself: download the source code (**Code**, then **Download ZIP**, or `git clone`).
 
 Run `setup.bat` (Windows) or `sh setup.sh` (Linux, macOS). It prepares everything the first time, then lets you **start the app** or **build an .exe**.
 
@@ -16,7 +16,7 @@ Run `setup.bat` (Windows) or `sh setup.sh` (Linux, macOS). It prepares everythin
 ### v2.0.0
 
 - **Fixed:** the game now starts, without sound, when there is no audio device (before, it failed).
-- **Added:** Linux and macOS support (`sh setup.sh`). Windows is tested most; macOS is untested. The download is for Windows.
+- **Added:** Linux and Mac support.
 
 ## Features
 
