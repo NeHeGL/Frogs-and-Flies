@@ -1,0 +1,27 @@
+{
+  "name": "Frogs and Flies",
+  "python": {
+    "entry": "main.py",
+    "min": "3.11"
+  },
+  "modes": [
+    {
+      "key": "app",
+      "label": "Start app"
+    }
+  ],
+  "build": {
+    "win": "build_windows.bat",
+    "linux": "build_linux.sh",
+    "mac": "build_mac.sh"
+  },
+  "program": {
+    "win": "dist/Frogs and Flies.exe",
+    "unix": "dist/Frogs and Flies"
+  },
+  "apt": [
+    "python3-venv",
+    "binutils",
+    "libpulse0"
+  ]
+}
