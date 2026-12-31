@@ -26,3 +26,6 @@ rom/
 # Config file (auto-generated at runtime)
 frogs and flies.cfg
 .git_disabled/
+.venv-unix/
+# the one build recipe used on every system
+!Frogs and Flies.spec

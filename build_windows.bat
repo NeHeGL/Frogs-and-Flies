@@ -1,5 +1,5 @@
 @echo off
-rem build.bat - builds the Release version of Frogs and Flies: dist\Frogs and Flies.exe
+rem build_windows.bat - builds the Release version of Frogs and Flies: dist\Frogs and Flies.exe
 rem Uses Python 3.11 or newer from the PATH (offers to install Python with winget when it is missing).
 rem The GitHub "Release" workflow runs this same script, then zips the .exe with README.md and app_image.jpg.
 setlocal
@@ -39,7 +39,7 @@ echo Installing the build requirements...
 if errorlevel 1 goto :fail
 
 echo Building dist\Frogs and Flies.exe...
-"%PY%" -m PyInstaller --onefile --windowed --name "Frogs and Flies" --icon frog_icon.ico --add-data "sounds;sounds" --add-data "frog_icon.ico;." main.py --noconfirm --clean
+"%PY%" -m PyInstaller "Frogs and Flies.spec" --noconfirm --clean
 if errorlevel 1 goto :fail
 
 echo.

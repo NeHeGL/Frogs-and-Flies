@@ -31,14 +31,20 @@ class SoundSystem:
     
     def __init__(self, sample_rate=22050):
         """Initialize the sound system."""
-        pygame.mixer.init(frequency=sample_rate, size=-16, channels=2, buffer=512)
-        pygame.mixer.music.set_volume(1.0)  # Set mixer volume to max
         self.sample_rate = sample_rate
-        
-        # Load sounds from sounds directory
         self.sounds = {}
-        self.load_sounds()
-        
+        try:
+            pygame.mixer.init(frequency=sample_rate, size=-16, channels=2, buffer=512)
+            pygame.mixer.music.set_volume(1.0)  # Set mixer volume to max
+        except pygame.error as e:
+            # no audio device: play the game without sound (every play_ method finds nothing to play)
+            print(f"No sound: {e}")
+            if sys.platform.startswith("linux"):
+                print("On Linux, install the sound library: sudo apt install libpulse0")
+        else:
+            # Load sounds from sounds directory
+            self.load_sounds()
+
         # Track last played sounds to avoid repeats
         self.last_catch_frame = -100
         self.last_snap_frame = -100

@@ -54,9 +54,9 @@ python main.py
 
 ## Building from source
 
-Run **`build.bat`** (double-click it, or run it from a command prompt in this folder). It needs Python 3.11 or newer on the PATH; it sets up a local `.venv`, installs the requirements and PyInstaller, and builds `dist\Frogs and Flies.exe`.
+Run **`build_windows.bat`** (double-click it, or run it from a command prompt in this folder). It needs Python 3.11 or newer on the PATH; it sets up a local `.venv`, installs the requirements and PyInstaller, and builds `dist\Frogs and Flies.exe`.
 
-Releases are made the same way: the GitHub **Release** workflow (`.github/workflows/release.yml`, run from the Actions tab with a version such as `v1.2.3`) runs `build.bat`, then publishes `Frogs-and-Flies-vX.Y.Z-windows-x64.zip` holding the program, `README.md` and `app_image.jpg`.
+Releases are made the same way: the GitHub **Release** workflow (`.github/workflows/release.yml`, run from the Actions tab with a version such as `v1.2.3`) runs `build_windows.bat`, then publishes `Frogs-and-Flies-vX.Y.Z-windows-x64.zip` holding the program, `README.md` and `app_image.jpg`.
 
 ## Configuration
 
@@ -101,3 +101,16 @@ Python reimplementation by [NeHe Productions](https://nehe.gamedev.net)
 If you find this project useful, you can support my work on [Ko-fi](https://ko-fi.com/nehegl).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/nehegl)
+
+## Building on Linux and macOS
+
+```bash
+sh build_linux.sh   # Linux
+sh build_mac.sh     # macOS
+```
+
+On Ubuntu, Debian and Mint the Linux scripts install the system packages they need (`sudo` asks for your password).
+
+Needs Python 3.11+ with venv (Debian/Ubuntu: `sudo apt install python3-venv`). The program is written to `dist/`.
+
+For sound on Linux the system needs PulseAudio or ALSA libraries, which most desktops already have; if the game is silent, run `sudo apt install libpulse0`. Windows, Linux and macOS build files are included, but only Windows has been tested thoroughly. The release download is for Windows. On a Mac, get Python from Homebrew (`brew install python@3.12`).
