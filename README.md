@@ -1,5 +1,7 @@
 # Frogs and Flies
 
+**Runs on Windows, Linux and macOS.** The release download is for Windows; on Linux and macOS, build from source with `build_linux.sh` or `build_mac.sh`. macOS is untested.
+
 **2026 Jeff Molofee (NeHe)**
 
 A faithful Python/pygame reimplementation of the classic **Frogs and Flies** (Mattel Electronics, M Network label, 1982) for the Atari 2600, reverse-engineered from the original 6502 assembly source.
